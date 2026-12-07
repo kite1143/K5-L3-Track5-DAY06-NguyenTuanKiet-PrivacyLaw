@@ -1,2 +1,5 @@
 ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+P1,Chống cho mượn tài khoản tài xế (FaceCheck),THOA_THUAN,anh_khuon_mat;anh_cccd;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,"Luật 91/2025/QH15, Điều 19.1.d (thực hiện thỏa thuận hợp tác tài xế)","Không dùng DONG_Y vì tài xế bị chặn nhận chuyến nếu từ chối (không tự nguyện)"
+P2,Chấm điểm an toàn lái xe và xét thưởng kỷ luật (SafeScore),THOA_THUAN,toa_do_gps;toc_do;gia_toc;diem_an_toan,"Luật 91/2025/QH15, Điều 19.1.d (thực hiện thỏa thuận quản lý chất lượng an toàn)","Cần bổ sung rõ vào thỏa thuận hợp tác và chỉ thu khi đang chở khách"
+P3,Đặt mức ưu tiên xếp chuyến làm giảm thu nhập tự động từ SafeScore,KHONG_CO,diem_an_toan;muc_uu_tien,"Chưa có trong thỏa thuận ban đầu; không đủ điều kiện Điều 9 và Điều 19 Luật 91/2025/QH15","Mục đích phát sinh ngoài thỏa thuận ban đầu, ảnh hưởng trực tiếp thu nhập tài xế"
+P4,FaceCheck lưu ảnh 90 ngày và dùng để cải thiện mô hình AI,KHONG_CO,anh_khuon_mat;anh_cccd,"Không có cơ sở theo Luật 91/2025/QH15, Điều 9 và Điều 19","Mục đích ẩn trong điều khoản nhà cung cấp, ngoài thỏa thuận ban đầu với tài xế"

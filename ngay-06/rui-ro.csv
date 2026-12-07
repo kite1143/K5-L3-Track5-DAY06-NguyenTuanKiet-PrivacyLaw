@@ -1,2 +1,7 @@
 ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
-R1,Ảnh khuôn mặt bị lộ từ nhà cung cấp,LO_LOT,2,3,Hợp đồng xử lý dữ liệu; xóa ảnh sau 24 giờ,Trưởng vận hành tài xế,1,3
+R1,Ảnh khuôn mặt và ảnh CCCD bị lộ từ nhà cung cấp FaceCheck,LO_LOT,2,3,"Ký hợp đồng xử lý dữ liệu chặt chẽ, mã hóa truyền tải và buộc xóa ảnh gốc ngay sau khi xác thực (tối đa 24 giờ)",Trưởng vận hành tài xế,1,3
+R2,Chuyển dữ liệu sinh trắc học và GPS ra nước ngoài (Singapore) khi chưa có hồ sơ đánh giá tác động,CHUYEN_NUOC_NGOAI,3,3,"Lập hồ sơ đánh giá tác động chuyển dữ liệu ra nước ngoài (Mẫu 09) gửi A05 trong 60 ngày và chuyển sao lưu về vùng Việt Nam",Trưởng bộ phận Pháp chế,1,2
+R3,Khóa tài khoản tự động sau 2 lần quét sai và hạ mức ưu tiên xếp chuyến làm giảm thu nhập tài xế oan,QUYET_DINH_TU_DONG,3,3,"Bỏ khóa tự động, chuyển sang xác minh thủ công trong 15 phút và bổ sung quy trình khiếu nại điểm an toàn có con người xem xét",Trưởng vận hành tài xế,1,2
+R4,SDK phân tích bên thứ ba thu thừa danh bạ điện thoại và danh sách ứng dụng của tài xế,THU_THUA,3,2,"Tắt toàn bộ cấu hình thu thập danh bạ và danh sách ứng dụng trên SDK, rà soát lại mọi SDK bên thứ ba trước khi phát hành",Giám đốc sản phẩm,1,1
+R5,FaceCheck dùng ảnh khuôn mặt tài xế để huấn luyện cải thiện mô hình AI ngoài mục đích xác thực,SAI_MUC_DICH,3,2,"Đàm phán loại bỏ điều khoản dùng ảnh cải thiện mô hình trong hợp đồng với FaceCheck hoặc thay nhà cung cấp khác",Trưởng bộ phận Pháp chế,1,2
+R6,Lưu ảnh khuôn mặt và tọa độ GPS vô thời hạn khi không có lịch xóa dữ liệu,LUU_QUA_HAN,3,2,"Áp dụng lịch lưu giữ tự động: xóa ảnh sau 24 giờ, xóa GPS thô sau 30 ngày và xóa toàn bộ khi tài xế chấm dứt hợp tác",Giám đốc vận hành,1,1

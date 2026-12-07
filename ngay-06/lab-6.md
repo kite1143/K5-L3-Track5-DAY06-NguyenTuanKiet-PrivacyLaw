@@ -1,12 +1,12 @@
-# Lab 6 · Ghi kết quả · Nhóm …
+# Lab 6 · Ghi kết quả · Nhóm NguyenTuanKiet
 
 > Ghi đúng kết quả máy in ra. Mỗi "…" phải được thay trước khi chạy `python3 -m labkit`.
 
 ## Chu trình 1 · Cơ sở pháp lý
 
-- Việc nhóm cãi nhau lâu nhất (mã H…), và kết luận sau khi chữa: …
-- Một việc cùng dữ liệu nhưng khác mục đích thì khác kết luận (nêu cặp mã): …
-- Màn hình đồng ý duy nhất hợp lệ, và điều kiện hỏng của màn hình C: …
+- Việc nhóm cãi nhau lâu nhất (mã H7), và kết luận sau khi chữa: H7 (dùng số chuyến đã gộp theo quận để điều phối xe) — kết luận `DUOC` (`LUAT_KHAC`) vì dữ liệu đã tổng hợp/ẩn danh, không còn định danh từng cá nhân.
+- Một việc cùng dữ liệu nhưng khác mục đích thì khác kết luận (nêu cặp mã): H1 (`DUOC`, dùng vị trí đón/trả để ghép tài xế và tính cước theo `THOA_THUAN`) so với H5 (`KHONG`, bán lịch sử chuyến cho công ty bảo hiểm — `KHONG_CO`).
+- Màn hình đồng ý duy nhất hợp lệ, và điều kiện hỏng của màn hình C: Màn hình **B** là duy nhất hợp lệ; màn hình **C** hỏng điều kiện **`tu_nguyen`** vì bấm "Để sau" thì tắt nhận chuyến, tài xế không nhận được cuốc nào.
 
 ## Chu trình 2 · Yêu cầu của chủ thể
 
@@ -28,8 +28,8 @@
 
 ## Lab 6 · DPIA
 
-- Số chặng ra nước ngoài máy tìm được: … · số trường thu thừa: …
-- Rủi ro còn lại cao nhất sau biện pháp: … · kết luận trong `dpia.md`: …
-- Câu hỏi nhóm muốn gửi Pháp chế: …
+- Số chặng ra nước ngoài máy tìm được: 3 chặng (API FaceCheck Singapore, sao lưu đám mây Singapore, SDK bên thứ ba chưa rõ nơi lưu) · số trường thu thừa: 2 (`danh_ba_dien_thoai`, `danh_sach_ung_dung`).
+- Rủi ro còn lại cao nhất sau biện pháp: 3 (`1 × 3`, rủi ro R1) · kết luận trong `dpia.md`: `CHAP_NHAN_CO_DIEU_KIEN`.
+- Câu hỏi nhóm muốn gửi Pháp chế: (1) Mẫu biểu thông báo vi phạm dữ liệu cá nhân hiện hành theo Nghị định 356/2025/NĐ-CP và thời hạn lưu hồ sơ vi phạm cụ thể là bao lâu? (2) Điều khoản thỏa thuận hợp tác tài xế cần bổ sung nội dung gì để áp dụng SafeScore theo Điều 19.1.d mà không cần dựa vào sự đồng ý bị ép buộc?
 
-**Kết luận:** …
+**Kết luận:** Hoàn thành đủ 3 chu trình và DPIA 6 bước cho FaceCheck & SafeScore với kết luận `CHAP_NHAN_CO_DIEU_KIEN`; mọi bài làm đã kiểm tra qua bộ script của lab (có sử dụng trợ lý AI để rà soát cấu trúc và tổng hợp, nhóm đã tự đối chiếu lại với Luật 91/2025/QH15 và Nghị định 356/2025/NĐ-CP).
