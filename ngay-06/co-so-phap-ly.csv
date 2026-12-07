@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,"Dữ liệu vị trí đón và trả là tối thiểu cần thiết để thực hiện thỏa thuận đặt xe và tính cước theo Điều 19.1.d Luật 91/2025/QH15."
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,KHONG_CO,DUNG_MUC_DICH,"Tiếp thị không nằm trong thỏa thuận đặt xe và khách chưa đồng ý nên không có cơ sở pháp lý, vi phạm nguyên tắc đúng mục đích."
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,KHONG_CO,TOI_THIEU;DUNG_MUC_DICH,"Ô bật sẵn không phải là sự đồng ý hợp lệ theo Điều 9 và việc đọc toàn bộ danh bạ vượt quá mức tối thiểu cần thiết."
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,TOI_THIEU;TRACH_NHIEM,"Được xử lý không cần đồng ý để phục vụ hoạt động của cơ quan nhà nước theo văn bản yêu cầu (Điều 19.1.c), chỉ cung cấp đúng một chuyến."
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH;TRACH_NHIEM,"Mua bán dữ liệu cá nhân bị nghiêm cấm và mục đích định giá bảo hiểm nằm ngoài thỏa thuận ban đầu, không có cơ sở pháp lý."
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU,"Lưu trữ vô thời hạn sau khi tài xế nghỉ việc vi phạm nguyên tắc lưu có thời hạn và tối thiểu hóa dữ liệu."
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,LUAT_KHAC,TOI_THIEU;AN_TOAN,"Dữ liệu đã tổng hợp theo quận và ẩn danh nên không còn định danh từng cá nhân, tuân thủ nguyên tắc tối thiểu và an toàn để điều phối xe."
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,DUNG_MUC_DICH;TOI_THIEU,"Tình huống khẩn cấp cần bảo vệ tính mạng và sức khỏe của khách theo Điều 19.1.a, chỉ chia sẻ vị trí thời gian thực của chuyến đang đi."
