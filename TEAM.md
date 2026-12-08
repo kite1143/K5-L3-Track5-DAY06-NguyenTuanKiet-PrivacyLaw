@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | `@kite1143` | | | Toàn bộ Chu trình 1–3, Lab 6 (DPIA 6 bước) và Capstone (`dpia-nhap.md`, `charter-v0.md`) |
+| 1 | `@kite1143` | Nguyễn Tuấn Kiệt | 2A202603417 | Toàn bộ Chu trình 1–3, Lab 6 (DPIA 6 bước) và Capstone (`dpia-nhap.md`, `charter-v0.md`) |
 
 ## Vai trong ba chu trình và Lab 6
 
